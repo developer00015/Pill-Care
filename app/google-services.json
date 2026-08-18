@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "684197283113",
+    "firebase_url": "https://medin-4b5e9-default-rtdb.firebaseio.com",
+    "project_id": "medin-4b5e9",
+    "storage_bucket": "medin-4b5e9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:684197283113:android:984f54798eaf94d5cfa338",
+        "android_client_info": {
+          "package_name": "org.techtown.medicheck"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDrNWSdVnWEHuwfRWJ5ixG9OnfcU8ztnCo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
